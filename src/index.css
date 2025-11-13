@@ -1,13 +1,95 @@
+/* Global page style */
 body {
+  min-height: 100vh;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
     sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, #f0f4f8 0%, #d9e2ec 100%);
+  color: #212529;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Center the card on the page */
+.app-shell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* Card design */
+.card.custom {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Card body padding */
+.card.custom .card-body {
+  padding: 2rem;
+}
+
+/* Card title */
+.card-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+/* Form inputs rounded + focus effect */
+.form-control {
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+/* Buttons */
+.btn-primary.btn-lg {
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 0.75rem;
+  box-shadow: 0 6px 20px rgba(13, 110, 253, 0.12);
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary.btn-lg:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.2);
+}
+
+/* Validation feedback */
+.is-valid {
+  border-color: #198754 !important;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: url("data:image/svg+xml,..."); /* optional icon */
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+/* Checkbox label */
+.form-check-label {
+  font-weight: 500;
+}
+
+/* Submitted data box */
+.alert-success {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(40, 167, 69, 0.08);
+  padding: 1rem 1.5rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .card.custom .card-body {
+    padding: 1.5rem 1rem;
+  }
 }
