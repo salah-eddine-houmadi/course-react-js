@@ -1,38 +1,67 @@
-.App {
+/* Global page style */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    sans-serif;
+  background: linear-gradient(180deg, #f0f4f8 0%, #d9e2ec 100%);
+  color: #212529;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Card form */
+.card.custom {
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* Card body padding */
+.card-body {
+  padding: 2rem;
+}
+
+/* Card title */
+.card-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 1.25rem;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Buttons */
+.btn-primary {
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 0.75rem;
+  transition: all 0.2s ease-in-out;
 }
 
-.App-link {
-  color: #61dafb;
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.2);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Alerts */
+.alert-success {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(40, 167, 69, 0.08);
+  padding: 1rem 1.5rem;
 }
