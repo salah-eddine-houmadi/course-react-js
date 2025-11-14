@@ -1,25 +1,39 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useContext } from "react";
+import ThemeProvider, { ThemeContext } from "./ThemeContext";
+import Home from "./components/Home";
+import "bootstrap/dist/css/bootstrap.min.css";
+import Maths from "./components/Calback";
+import UseMemoExample from "./components/UseMemo";
+import Counter from "./components/useReducer";
 
-function App() {
+function AppContent() {
+  const { darkMode, toggleTheme } = useContext(ThemeContext);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div
+      className={
+        darkMode ? "bg-dark text-white min-vh-100" : "bg-light min-vh-100"
+      }
+    >
+      <div className="container py-5">
+        <button className="btn btn-secondary mb-4" onClick={toggleTheme}>
+          {darkMode ? "☀️ Light Mode" : "🌙 Dark Mode"}
+        </button>
+
+        <Home />
+        <Maths />
+        <UseMemoExample />
+        <Counter />
+      
+      </div>
     </div>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <ThemeProvider>
+      <AppContent />
+    </ThemeProvider>
+  );
+}
